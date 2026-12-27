@@ -1,0 +1,9 @@
+{
+    "name": "365 Meal Plans",
+    "short_name": "365 Meal Plans",
+    "description": "Enjoy 365 days of breakfast, lunch and supper ideas",
+    "start_url": "https://365mealplans.com/",
+    "display": "fullscreen",
+    "orientation": "portrait",
+    "scope": "/"
+}
