@@ -26,5 +26,5 @@
     <!-- 🔘 Text for the CTA button that launches the TWA website -->
     <string name="get_started_text">GET STARTED</string>
 
-    <string name="app_description">Enjoy 365 days of breakfast, lunch and supper ideas</string>
+    <string name="app_description">A meal planning platform offering 365 days of breakfast, lunch and supper ideas</string>
 </resources>

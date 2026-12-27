@@ -13,10 +13,10 @@ Generated Android Trusted Web Activity (TWA) project for **365 Meal Plans**.
 | Package ID | `com.mealplans365.app` |
 | Website URL | https://365mealplans.com/ |
 | Verified host | 365mealplans.com |
-| Description | Enjoy 365 days of breakfast, lunch and supper ideas |
+| Description | A meal planning platform offering 365 days of breakfast, lunch and supper ideas |
 | Version code | 13 |
 | Version name | 13.0 |
-| Generated at | 2026-12-27 08:48:17 UTC |
+| Generated at | 2026-12-27 09:05:12 UTC |
 
 ## What This Project Contains
 
